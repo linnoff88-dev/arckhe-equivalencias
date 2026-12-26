@@ -1,6 +1,6 @@
 # Equivalências
 
-[![Equivalências: who takes over if your AI stops](guia/assets/banner-en.jpg)](https://inematds.github.io/equivalencias/guia/en/)
+[![Equivalências: who takes over if your AI stops](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-equivalencias/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ The AI that does your work could stop today: your usage limit runs out, or the s
 
 ## 📖 User guide
 
-Full guide, in plain language: **https://inematds.github.io/equivalencias/guia/en/**
+Full guide, in plain language: **https://linnoff88-dev.github.io/arckhe-equivalencias/guia/en/**
 
 ## Ask your AI
 
 Open Claude Code or Codex in a folder of yours and paste:
 
 ```text
-Read the repository https://github.com/inematds/equivalencias (README.md, exemplo.yaml and auditar.py) and explain to me in plain language what it does. Don't install or change anything before I say yes. Once I say yes: download the kit, run the tests, ask me which jobs I do with AI, which tool I use for each one and who would take over. Copy exemplo.yaml to meus-trabalhos.yaml, fill it in and show me the map. Only suggest backups if I want you to, and wait for me to approve each one. Don't say a backup works if it hasn't been tested.
+Read the repository https://github.com/linnoff88-dev/arckhe-equivalencias (README.md, exemplo.yaml and auditar.py) and explain to me in plain language what it does. Don't install or change anything before I say yes. Once I say yes: download the kit, run the tests, ask me which jobs I do with AI, which tool I use for each one and who would take over. Copy exemplo.yaml to meus-trabalhos.yaml, fill it in and show me the map. Only suggest backups if I want you to, and wait for me to approve each one. Don't say a backup works if it hasn't been tested.
 ```
 
 ## How much it costs
@@ -30,7 +30,7 @@ This kit helps you know who takes over each job if the AI doing it stops.
 
 - **`auditar.py`**: reads the list, writes the map and counts how many jobs have no backup.
 - **`exemplo.yaml`** and **`EXEMPLO.md`**: a list for a made-up store, for you to copy, and the map it produces.
-- **`mapa.yaml`** and **`MAPA.md`**: our real map, with three INEMA projects (guia, r7ex and refazvideo).
+- **`mapa.yaml`** and **`MAPA.md`**: our real map, with three ARCKHÉ AI projects (guia, r7ex and refazvideo).
 - **`FLUXO.md`**: the path in 5 steps.
 - **`teste.py`**: twelve checks of the program.
 
@@ -41,7 +41,7 @@ This kit helps you know who takes over each job if the AI doing it stops.
 You need Python 3.8 or newer and PyYAML. Tested on Linux with Python 3.12.
 
 ```bash
-git clone https://github.com/inematds/equivalencias.git
+git clone https://github.com/linnoff88-dev/arckhe-equivalencias.git
 cd equivalencias
 python3 -m venv .venv && . .venv/bin/activate
 pip install pyyaml

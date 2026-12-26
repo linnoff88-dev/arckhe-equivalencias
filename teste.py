@@ -47,8 +47,8 @@ def main():
             "grava o mapa ao lado do arquivo": (casa / "T.md").exists(),
             "arquivo que não existe dá aviso claro": "Não achei" in roda(casa, "nada.yaml").stderr,
         }
-        (casa / ".config/inema").mkdir(parents=True)
-        (casa / ".config/inema/modelos.env").write_text(ENV)
+        (casa / ".config/arckhe").mkdir(parents=True)
+        (casa / ".config/arckhe/modelos.env").write_text(ENV)
         s = roda(casa, str(casa / "t.yaml")).stdout
         casos["mesma empresa na configuração é apontada"] = "mesmo fornecedor" in linha("D")
     finally:

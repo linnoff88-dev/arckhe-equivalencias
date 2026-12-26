@@ -11,7 +11,7 @@ from pathlib import Path
 import yaml
 
 AQUI = Path(__file__).resolve().parent
-MODELOS = Path.home() / ".config/inema/modelos.env"
+MODELOS = Path.home() / ".config/arckhe/modelos.env"
 
 
 def ler_env():

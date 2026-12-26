@@ -1,6 +1,6 @@
 # Equivalências
 
-[![Equivalências: quem assume se a sua IA parar](guia/assets/banner.jpg)](https://inematds.github.io/equivalencias/guia/)
+[![Equivalências: quem assume se a sua IA parar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-equivalencias/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ A IA que faz o seu trabalho pode parar hoje: o limite acaba, o serviço cai. O E
 
 ## 📖 Guia de uso
 
-Guia completo, em linguagem simples: **https://inematds.github.io/equivalencias/guia/**
+Guia completo, em linguagem simples: **https://linnoff88-dev.github.io/arckhe-equivalencias/guia/**
 
 ## Peça para a sua IA
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/equivalencias (README.md, exemplo.yaml e auditar.py) e me explique em linguagem simples o que ele faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, rode os testes, me pergunte quais trabalhos eu faço com IA, qual ferramenta uso em cada um e quem assumiria. Copie o exemplo.yaml para meus-trabalhos.yaml, preencha e me mostre o mapa. Só sugira backups se eu quiser, e espere eu aprovar cada um. Não diga que um backup funciona sem ter sido testado.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-equivalencias (README.md, exemplo.yaml e auditar.py) e me explique em linguagem simples o que ele faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, rode os testes, me pergunte quais trabalhos eu faço com IA, qual ferramenta uso em cada um e quem assumiria. Copie o exemplo.yaml para meus-trabalhos.yaml, preencha e me mostre o mapa. Só sugira backups se eu quiser, e espere eu aprovar cada um. Não diga que um backup funciona sem ter sido testado.
 ```
 
 ## Quanto custa
@@ -30,7 +30,7 @@ Este kit serve para você saber quem assume cada trabalho se a IA que faz ele pa
 
 - **`auditar.py`**: lê a lista, escreve o mapa e conta quantos trabalhos estão sem backup.
 - **`exemplo.yaml`** e **`EXEMPLO.md`**: lista de uma loja inventada, para copiar, e o mapa que sai dela.
-- **`mapa.yaml`** e **`MAPA.md`**: o nosso mapa de verdade, com três projetos do INEMA (guia, r7ex e refazvideo).
+- **`mapa.yaml`** e **`MAPA.md`**: o nosso mapa de verdade, com três projetos do ARCKHÉ AI (guia, r7ex e refazvideo).
 - **`FLUXO.md`**: o caminho em 5 passos.
 - **`teste.py`**: doze conferências do programa.
 
@@ -41,7 +41,7 @@ Este kit serve para você saber quem assume cada trabalho se a IA que faz ele pa
 Precisa de Python 3.8 ou mais novo e do PyYAML. Testado em Linux com Python 3.12.
 
 ```bash
-git clone https://github.com/inematds/equivalencias.git
+git clone https://github.com/linnoff88-dev/arckhe-equivalencias.git
 cd equivalencias
 python3 -m venv .venv && . .venv/bin/activate
 pip install pyyaml
